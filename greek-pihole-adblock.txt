@@ -1,0 +1,61 @@
+# Greek ad/tracking domains for Pi-hole (ABP-style, Pi-hole v6)
+# Derived from Greek AdBlock Filter (kargig, CC BY-SA 4.0)
+# https://github.com/kargig/greek-adblockplus-filter
+# Only rules that work at DNS level (whole hostnames). ||domain^ also blocks subdomains.
+
+# --- Ad servers / ad networks (from whole-domain rules) ---
+||ad.gr.doubleclick.net^
+||ad2.linkwise.gr^
+||adserver.linkwise.gr^
+||affiliate.linkwise.gr^
+||adman.kathimerini.gr^
+||adman.otenet.gr^
+||ads.24media.gr^
+||ads.naftemporiki.gr^
+||adstorebluebird.cy^
+||adwebone.com^
+||banners.dol.gr^
+||bold.adman.gr^
+||gazzetta.adman.gr^
+||obj.adman.gr^
+||phaistos-ssp.adman.gr^
+||static.adman.gr^
+||cdn.orangeclickmedia.com^
+||clickbanner.gr^
+||d.agkn.com^
+||gpoint.gpoint.com.gr^
+||madinad.com^
+||madinad-data.s3.amazonaws.com^
+||serve.ads.gr^
+||smartadserver.com^
+||vidads.gr^
+
+# --- Dedicated ad/tracking hosts (from path rules and element rules) ---
+||ads.e-go.gr^
+||banners.otenet.gr^
+||astrack.mediacdn.com^
+||smart-ads.gr^
+||wigetmedia.com^
+||axiabanners.exodus.gr^
+||bs.serving-sys.com^
+||adspoiein.interten.gr^
+||geoloc12.geovisite.com^
+
+# --- Gambling / betting affiliates ---
+||el.williamhillcasino.com^
+||cacheserve.williamhill.com^
+||cacheserve.williamhillcasino.com^
+||serve.williamhill.com^
+||serve.williamhillcasino.com^
+||gr.partypoker.com^
+||media.mybet.com^
+||ads.meridianbet.gr^
+||adserving.unibet.com^
+||ff.connextra.com^
+||partner.sbaffiliates.com^
+||affiliates.stanjamesaffiliates.com^
+||wagershare.com^
+
+# --- Anti-phishing ---
+||goldenconcept.ir^
+||indusviva.com^
